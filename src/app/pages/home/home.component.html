@@ -23,6 +23,7 @@
     <p>Currently working at</p>
     <h2>IG Infotech</h2>
     <strong>Developer - Login Team</strong>
+    <a routerLink="/experience" fragment="ig-infotech">View experience</a>
   </div>
 </section>
 
@@ -42,26 +43,42 @@
     </p>
   </article>
 
-  <article class="panel">
+  <article class="panel timeline-panel">
     <h2>Experience</h2>
-    <p>
-      I started as a <strong>BigID Developer</strong> at
-      <a href="https://www.cognizant.com/in/en" target="_blank">Cognizant Technology Solutions</a>,
-      working on data-source scanning, connectivity troubleshooting, tool
-      upgrades across PROD, DEV and UAT, Docker/Unix operations, and custom
-      Spring Boot API connectors for privacy workflows.
-    </p>
-    <p>
-      I later worked as a <strong>Software Engineer</strong> at
-      <a href="https://www.globallogic.com/in/" target="_blank">GlobalLogic India Pvt. Ltd.</a>,
-      where I trained in Core Java and Spring Boot and built an internal Job
-      Portal POC from scratch.
-    </p>
-    <p>
-      I also worked as a <strong>Software Engineer (Vendor Consultant)</strong>
-      with Flipkart's Reliability and Productivity team, contributing to
-      systems around metrics, logs, and alerts.
-    </p>
+    <div class="timeline">
+      <a class="timeline-item current" routerLink="/experience" fragment="ig-infotech">
+        <span></span>
+        <div>
+          <strong>Developer - Login Team</strong>
+          <p>IG Infotech</p>
+        </div>
+        <mat-icon>arrow_forward</mat-icon>
+      </a>
+      <a class="timeline-item" routerLink="/experience" fragment="flipkart">
+        <span></span>
+        <div>
+          <strong>Software Engineer (Vendor Consultant)</strong>
+          <p>Flipkart Reliability and Productivity team</p>
+        </div>
+        <mat-icon>arrow_forward</mat-icon>
+      </a>
+      <a class="timeline-item" routerLink="/experience" fragment="globallogic">
+        <span></span>
+        <div>
+          <strong>Software Engineer</strong>
+          <p>GlobalLogic India Pvt. Ltd.</p>
+        </div>
+        <mat-icon>arrow_forward</mat-icon>
+      </a>
+      <a class="timeline-item" routerLink="/experience" fragment="cognizant">
+        <span></span>
+        <div>
+          <strong>BigID Developer</strong>
+          <p>Cognizant Technology Solutions</p>
+        </div>
+        <mat-icon>arrow_forward</mat-icon>
+      </a>
+    </div>
   </article>
 
   <article class="panel panel-wide">

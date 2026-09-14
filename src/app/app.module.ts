@@ -10,6 +10,7 @@ import { HomeComponent } from './pages/home/home.component';
 import { NotFoundComponent } from './pages/not-found/not-found.component';
 import { ProfileComponent } from './pages/profile/profile.component';
 import { ProjectsComponent } from './pages/projects/projects.component';
+import { ExperienceComponent } from './pages/experience/experience.component';
 
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatSidenavModule } from '@angular/material/sidenav';
@@ -26,6 +27,7 @@ import { MatDividerModule } from '@angular/material/divider';
     NotFoundComponent,
     ProfileComponent,
     ProjectsComponent,
+    ExperienceComponent,
   ],
   imports: [
     BrowserModule,

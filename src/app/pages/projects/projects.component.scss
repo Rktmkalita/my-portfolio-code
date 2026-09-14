@@ -34,14 +34,14 @@ h1 {
 }
 
 .project-card {
-  align-items: center;
+  align-items: flex-start;
   background: #ffffff;
   border: 1px solid #dbe4ee;
   border-radius: 8px;
   color: #223047;
   display: flex;
   gap: 12px;
-  min-height: 82px;
+  min-height: 150px;
   padding: 18px;
   text-decoration: none;
   transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
@@ -58,9 +58,30 @@ h1 {
   flex: 0 0 auto;
 }
 
-.project-card span {
+.project-card strong {
+  color: #172033;
+  display: block;
   font-weight: 700;
   line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  color: #526071;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.project-card span {
+  background: #e8f3f1;
+  border-radius: 999px;
+  color: #0f4f4a;
+  display: inline-flex;
+  font-size: 0.76rem;
+  font-weight: 800;
+  margin: 0 6px 6px 0;
+  padding: 5px 9px;
 }
 
 @media (max-width: 640px) {
