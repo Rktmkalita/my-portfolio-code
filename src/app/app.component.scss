@@ -1,73 +1,176 @@
 mat-toolbar {
-  // background: #004a9f;
-  background: #575d68fa;
-  color: white;
+  background: #111827;
+  color: #ffffff;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.toolbar-content {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  font-weight: 800;
+  gap: 10px;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #2dd4bf;
+  border-radius: 6px;
+  color: #0f172a;
+  display: inline-flex;
+  font-size: 0.78rem;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.toolbar-links {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.toolbar-links a {
+  align-items: center;
+  border-radius: 6px;
+  color: #e5eef8;
+  display: inline-flex;
+  justify-content: center;
+  height: 38px;
+  padding: 0;
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+  width: 38px;
+}
+
+.brand-symbol {
+  align-items: center;
+  display: inline-flex;
+  height: 22px;
+  justify-content: center;
+  width: 22px;
+}
+
+.linkedin-symbol {
+  background: #0a66c2;
+  border-radius: 4px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.github-symbol svg {
+  fill: currentColor;
+  height: 24px;
+  width: 24px;
+}
+
+.toolbar-links a:hover {
+  background: rgba(45, 212, 191, 0.14);
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 mat-sidenav {
-  margin: 16px;
-  width: 200px;
+  background: #172033;
   border-right: none;
-  background: #616366fa;
-  color: white;
-  border-radius: 10px;
-  padding: 16px;
+  border-radius: 8px;
+  color: #ffffff;
+  margin: 20px;
+  padding: 20px 16px;
   text-align: center;
+  width: 230px;
 }
 
 .content {
-  height: calc(100vh - 130px);
-  border-radius: 10px;
-  margin: 16px;
-  margin-left: 32px;
-  padding: 16px;
+  background: transparent;
+  box-shadow: none;
+  height: calc(100vh - 104px);
+  margin: 20px 24px 20px 8px;
   overflow: auto;
-  background: #b8bcc2fa;
-  // color: white;
+  padding: 0;
 }
 
 mat-sidenav-container {
-  height: calc(100vh - 65px);
+  background:
+    linear-gradient(135deg, rgba(45, 212, 191, 0.18), rgba(251, 191, 36, 0.12)),
+    #f4f7fb;
+  height: calc(100vh - 64px);
 }
 
 .menu-button {
-  width: 100%;
-  display: flex;
   align-items: center;
-  justify-content: flex-start;
+  border-radius: 6px;
+  color: #dbeafe;
+  display: flex;
   font-size: 1rem;
+  justify-content: flex-start;
+  min-height: 44px;
+  width: 100%;
 
   mat-icon {
     margin-right: 8px;
   }
 }
 
-.icon {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
+.menu-button:hover {
+  background: rgba(45, 212, 191, 0.12);
+  color: #ffffff;
 }
 
 .avatar {
-  margin-top: 16px;
-  width: 100px;
-  height: 100px;
+  border: 3px solid rgba(255, 255, 255, 0.9);
   border-radius: 50%;
+  height: 110px;
+  margin-top: 8px;
+  object-fit: cover;
+  width: 110px;
 }
 
 .name {
-  margin-top: 8px;
-  font-weight: normal;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin: 14px 0 4px;
 }
 
 .designation {
-  margin-top: 2px;
-  font-size: 0.7rem;
-  color: lightgrey;
+  color: #99f6e4;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.company {
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  margin: 4px 0 0;
 }
 
 mat-divider {
-  margin-top: 16px;
+  background-color: rgba(255, 255, 255, 0.24);
   margin-bottom: 16px;
-  background-color: rgba(255, 255, 255, 0.5);
+  margin-top: 16px;
+}
+
+@media (max-width: 800px) {
+  mat-sidenav {
+    margin: 12px;
+  }
+
+  .content {
+    height: calc(100vh - 88px);
+    margin: 12px;
+  }
 }
