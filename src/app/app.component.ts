@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, HostListener, ViewChild } from '@angular/core';
 import { BreakpointObserver } from '@angular/cdk/layout';
 import { MatSidenav } from '@angular/material/sidenav';
 import { Router, NavigationEnd } from '@angular/router';
@@ -13,11 +13,27 @@ import { delay, filter } from 'rxjs';
 })
 export class AppComponent {
   title = 'my-portfolio';
+  isPhotoOpen = false;
 
   @ViewChild(MatSidenav)
   sidenav!: MatSidenav;
 
   constructor(private observer: BreakpointObserver, private router: Router) {}
+
+  openPhotoModal(): void {
+    this.isPhotoOpen = true;
+  }
+
+  closePhotoModal(): void {
+    this.isPhotoOpen = false;
+  }
+
+  @HostListener('document:keydown.escape')
+  onEscapePress(): void {
+    if (this.isPhotoOpen) {
+      this.closePhotoModal();
+    }
+  }
 
   ngAfterViewInit() {
     this.observer
